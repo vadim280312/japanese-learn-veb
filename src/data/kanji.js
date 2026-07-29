@@ -1,0 +1,17 @@
+export const kanjiList = [
+  { char: '日', meaning: 'день, солнце', onyomi: 'ニチ, ジツ', kunyomi: 'ひ, か', strokes: 4, examples: ['日本 (Япония)', '今日 (сегодня)', '日曜日 (воскресенье)'] },
+  { char: '月', meaning: 'месяц, луна', onyomi: 'ゲツ, ガツ', kunyomi: 'つき', strokes: 4, examples: ['月曜日 (понедельник)', '一月 (январь)', '毎月 (каждый месяц)'] },
+  { char: '火', meaning: 'огонь', onyomi: 'カ', kunyomi: 'ひ, ほ', strokes: 4, examples: ['火曜日 (вторник)', '花火 (фейерверк)', '火山 (вулкан)'] },
+  { char: '水', meaning: 'вода', onyomi: 'スイ', kunyomi: 'みず', strokes: 4, examples: ['水曜日 (среда)', '水色 (голубой)', '水泳 (плавание)'] },
+  { char: '木', meaning: 'дерево, лес', onyomi: 'モク, ボク', kunyomi: 'き, こ', strokes: 4, examples: ['木曜日 (четверг)', '大木 (большое дерево)', '木製 (деревянный)'] },
+  { char: '金', meaning: 'золото, деньги', onyomi: 'キン, コン', kunyomi: 'かね, かな', strokes: 8, examples: ['金曜日 (пятница)', 'お金 (деньги)', '金魚 (золотая рыбка)'] },
+  { char: '土', meaning: 'земля, почва', onyomi: 'ド, ト', kunyomi: 'つち', strokes: 3, examples: ['土曜日 (суббота)', '土地 (земля)', '粘土 (глина)'] },
+  { char: '人', meaning: 'человек', onyomi: 'ジン, ニン', kunyomi: 'ひと', strokes: 2, examples: ['日本人 (японец)', '人口 (население)', '大人 (взрослый)'] },
+  { char: '大', meaning: 'большой', onyomi: 'ダイ, タイ', kunyomi: 'おお', strokes: 3, examples: ['大学 (университет)', '大人 (взрослый)', '大雨 (сильный дождь)'] },
+  { char: '小', meaning: 'маленький', onyomi: 'ショウ', kunyomi: 'ちい, こ', strokes: 3, examples: ['小学校 (начальная школа)', '小さい (маленький)', '小雨 (мелкий дождь)'] },
+  { char: '山', meaning: 'гора', onyomi: 'サン', kunyomi: 'やま', strokes: 3, examples: ['富士山 (Фудзи)', '火山 (вулкан)', '山田 (Ямада)'] },
+  { char: '川', meaning: 'река', onyomi: 'セン', kunyomi: 'かわ', strokes: 3, examples: ['川口 (Кавагути)', '河川 (реки)', '小川 (ручей)'] },
+  { char: '田', meaning: 'рисовое поле', onyomi: 'デン', kunyomi: 'た', strokes: 5, examples: ['田んぼ (рисовое поле)', '田中 (Танака)', '水田 (заливное поле)'] },
+  { char: '目', meaning: 'глаз', onyomi: 'モク', kunyomi: 'め', strokes: 5, examples: ['目的 (цель)', '目玉 (глазное яблоко)', '一目 (один взгляд)'] },
+  { char: '口', meaning: 'рот', onyomi: 'コウ, ク', kunyomi: 'くち', strokes: 3, examples: ['人口 (население)', '入口 (вход)', '出口 (выход)'] },
+];
